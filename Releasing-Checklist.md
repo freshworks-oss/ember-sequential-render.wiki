@@ -4,6 +4,7 @@
      1. Pull latest master
      2. Ensure you've the required [SSH credentials setup](https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh)
      3. Run `ember deploy production`
+     4. Verify asset path for images. Update if necessary
 4. Publish to NPM
      1. `npm login`
      2. `npm publish --dry-run` to verify the build
